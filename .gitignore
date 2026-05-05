@@ -1,0 +1,6 @@
+AppData/
+node_modules/
+build/
+.dart_tool/
+__pycache__/
+*.log
